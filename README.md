@@ -1,4 +1,4 @@
-A script that pins RPS processing to big cores on the NanoPI R6S for better performance in SQM using the cake queueing discipline, with the piece of cakequeue setup script.
+A script that pins RPS processing to big cores on the NanoPI R6S for better performance in SQM using the cake queueing discipline, with the piece of cake queue setup script.
 
 This attempts to solve the issue with the ARM big.LITTLE architecture and how OpenWRT by default handles RPS.
 
