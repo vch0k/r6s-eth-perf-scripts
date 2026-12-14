@@ -15,8 +15,8 @@ A script that pins RPS processing to big cores on the NanoPI R6S for better perf
     - LUCI
       - System -> Startup -> Initscripts 
     - Terminal
-      - service enable cpugov
-      - service enable rps-big-cores
+      - service cpugov enable
+      - service rps-big-cores enable
 4. Add the following to /etc/sysupgrade.conf for it to survive attended sysupgrades.  
 ```
 /etc/init.d/cpugov
