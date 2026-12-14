@@ -28,3 +28,20 @@ A script that pins RPS processing to big cores on the NanoPI R6S for better perf
 > [!WARNING]
 > You need to have Packet Steering Disabled as the script will handle everything. Do not use irqbalance.
 
+## Checking if the scripts working correctly
+
+Check if cpugov is set by typing: `cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor`  
+It should return:
+```
+performance
+performance
+performance
+performance
+performance
+performance
+performance
+performance
+```
+
+Check if rps-big-cores is set correctly by typing: `cat /sys/class/net/eth1/queues/rx-*/rps_cpus`  
+It should return: `f0`
