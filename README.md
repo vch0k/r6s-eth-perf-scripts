@@ -1,4 +1,4 @@
-### NanoPI R6S eth performance tuning
+# NanoPI R6S eth performance tuning
 
 ## Description
 
