@@ -1,0 +1,10 @@
+#!/bin/sh /etc/rc.common
+
+START=95
+
+start() {
+    # set all cores to performance
+    for gov in /sys/devices/system/cpu/cpu*/cpufreq/scaling_governor; do
+        echo performance > "$gov"
+    done
+}
